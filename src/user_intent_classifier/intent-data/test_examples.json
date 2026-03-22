@@ -1,0 +1,108 @@
+{
+  "test_examples": [
+    {
+      "user_input": "What are the privacy implications of the smart thermostat device?",
+      "intent": "privacy-query"
+    },
+    {
+      "user_input": "Does the security camera device share data with third parties?",
+      "intent": "privacy-query"
+    },
+    {
+      "user_input": "What privacy options does the fitness tracker device provide?",
+      "intent": "privacy-query"
+    },
+    {
+      "user_input": "Can I delete my data from the servers?",
+      "intent": "privacy-query"
+    },
+    {
+      "user_input": "What are the data sharing practices of this device?",
+      "intent": "privacy-query"
+    },
+    {
+      "user_input": "Show me the privacy policy for the smart speaker device.",
+      "intent": "privacy-query"
+    },
+    {
+      "user_input": "What does this smart light bulb do?",
+      "intent": "device-functionality-query"
+    },
+    {
+      "user_input": "What can I do with this smart lock device?",
+      "intent": "device-functionality-query"
+    },
+    {
+      "user_input": "Explain this smart home hub.",
+      "intent": "device-functionality-query"
+    },
+    {
+      "user_input": "Who makes this smart refrigerator?",
+      "intent": "device-functionality-query"
+    },
+    {
+      "user_input": "How to set up this smart plug?",
+      "intent": "device-functionality-query"
+    },
+    {
+      "user_input": "What is the model number of this device?",
+      "intent": "device-functionality-query"
+    },
+    {
+      "user_input": "What is the current status of the smart bulb?",
+      "intent": "device-status-related-information"
+    },
+    {
+      "user_input": "What are the recent activities of the security camera?",
+      "intent": "device-status-related-information"
+    },
+    {
+      "user_input": "What does the network communication look like for this device?",
+      "intent": "device-status-related-information"
+    },
+    {
+      "user_input": "Show the device activity for the smart thermostat.",
+      "intent": "device-status-related-information"
+    },
+    {
+      "user_input": "Show the network activity of the smart lock.",
+      "intent": "device-status-related-information"
+    },
+    {
+      "user_input": "Block the smart speaker device.",
+      "intent": "device-action-command"
+    },
+    {
+      "user_input": "Unblock the smart camera.",
+      "intent": "device-action-command"
+    },
+    {
+      "user_input": "Disconnect from the wifi network.",
+      "intent": "device-action-command"
+    },
+    {
+      "user_input": "Connect to the wifi network.",
+      "intent": "device-action-command"
+    },
+    {
+      "user_input": "Turn on the smart light.",
+      "intent": "device-action-command"
+    },
+    {
+      "user_input": "Set the device in guest mode.",
+      "intent": "device-action-command"
+    },
+    {
+      "user_input": "Set temperature to 50F.",
+      "intent": "device-action-command"
+    },
+    {
+      "user_input": "Set brightness to 50%.",
+      "intent": "device-action-command"
+    },
+    {
+      "user_input": "Change light color to yellow.",
+      "intent": "device-action-command"
+    }
+  ]
+}

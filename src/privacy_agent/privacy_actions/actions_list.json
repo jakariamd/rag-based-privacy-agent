@@ -1,0 +1,397 @@
+[
+  {
+    "device_type": "Smart Thermostat",
+    "brand": "Nest",
+    "actions": {
+      "functionality": [
+        {
+          "action": "turn_on",
+          "description": "Turn on the thermostat",
+          "parameters": []
+        },
+        {
+          "action": "turn_off",
+          "description": "Turn off the thermostat",
+          "parameters": []
+        },
+        {
+          "action": "set_temperature",
+          "description": "Set target temperature",
+          "parameters": ["temperature"]
+        },
+        {
+          "action": "set_mode",
+          "description": "Set heating/cooling mode",
+          "parameters": ["mode"]
+        },
+        {
+          "action": "schedule_temperature",
+          "description": "Schedule temperature changes",
+          "parameters": ["schedule", "temperature", "time"]
+        },
+        {
+          "action": "get_status",
+          "description": "Get current thermostat status",
+          "parameters": []
+        }
+      ],
+      "privacy_security": [
+        {
+          "action": "disconnect_from_network",
+          "description": "Disconnect thermostat from Wi-Fi network",
+          "parameters": []
+        },
+        {
+          "action": "enable_guest_mode",
+          "description": "Enable guest mode to limit data collection",
+          "parameters": []
+        },
+        {
+          "action": "disable_guest_mode",
+          "description": "Disable guest mode",
+          "parameters": []
+        },
+        {
+          "action": "block_ip",
+          "description": "Block specific IP addresses from accessing device",
+          "parameters": ["ip_address"]
+        },
+        {
+          "action": "clear_usage_history",
+          "description": "Clear temperature and usage history",
+          "parameters": []
+        },
+        {
+          "action": "disable_location_tracking",
+          "description": "Turn off location-based temperature adjustments",
+          "parameters": []
+        },
+        {
+          "action": "enable_local_only_mode",
+          "description": "Operate without cloud connectivity",
+          "parameters": []
+        },
+        {
+          "action": "change_device_password",
+          "description": "Update device access password",
+          "parameters": ["new_password"]
+        },
+        {
+          "action": "disable_data_sharing",
+          "description": "Stop sharing usage data with third parties",
+          "parameters": []
+        }
+      ]
+    }
+  },
+  {
+    "device_type": "Security Camera",
+    "brand": "Ring",
+    "actions": {
+      "functionality": [
+        {
+          "action": "turn_on",
+          "description": "Turn on the security camera",
+          "parameters": []
+        },
+        {
+          "action": "turn_off",
+          "description": "Turn off the security camera",
+          "parameters": []
+        },
+        {
+          "action": "start_recording",
+          "description": "Start video recording",
+          "parameters": []
+        },
+        {
+          "action": "stop_recording",
+          "description": "Stop video recording",
+          "parameters": []
+        },
+        {
+          "action": "take_snapshot",
+          "description": "Take a photo snapshot",
+          "parameters": []
+        },
+        {
+          "action": "set_motion_detection",
+          "description": "Enable/disable motion detection",
+          "parameters": ["enabled"]
+        },
+        {
+          "action": "adjust_video_quality",
+          "description": "Change video recording quality",
+          "parameters": ["quality"]
+        }
+      ],
+      "privacy_security": [
+        {
+          "action": "disconnect_from_network",
+          "description": "Disconnect camera from Wi-Fi network",
+          "parameters": []
+        },
+        {
+          "action": "enable_privacy_mode",
+          "description": "Temporarily disable recording and live view",
+          "parameters": []
+        },
+        {
+          "action": "disable_privacy_mode",
+          "description": "Re-enable recording and live view",
+          "parameters": []
+        },
+        {
+          "action": "block_ip",
+          "description": "Block specific IP addresses from accessing camera",
+          "parameters": ["ip_address"]
+        },
+        {
+          "action": "delete_recordings",
+          "description": "Delete stored video recordings",
+          "parameters": ["time_range"]
+        },
+        {
+          "action": "disable_cloud_storage",
+          "description": "Stop uploading recordings to cloud",
+          "parameters": []
+        },
+        {
+          "action": "enable_local_storage_only",
+          "description": "Store recordings locally only",
+          "parameters": []
+        },
+        {
+          "action": "change_admin_password",
+          "description": "Update camera admin password",
+          "parameters": ["new_password"]
+        },
+        {
+          "action": "disable_remote_access",
+          "description": "Block remote viewing capabilities",
+          "parameters": []
+        },
+        {
+          "action": "enable_encryption",
+          "description": "Enable end-to-end encryption for recordings",
+          "parameters": []
+        },
+        {
+          "action": "set_recording_schedule",
+          "description": "Set specific times when recording is allowed",
+          "parameters": ["schedule"]
+        }
+      ]
+    }
+  },
+  {
+    "device_type": "Smart Light Bulb",
+    "brand": "Philips Hue",
+    "actions": {
+      "functionality": [
+        {
+          "action": "turn_on",
+          "description": "Turn on the light bulb",
+          "parameters": []
+        },
+        {
+          "action": "turn_off",
+          "description": "Turn off the light bulb",
+          "parameters": []
+        },
+        {
+          "action": "set_brightness",
+          "description": "Adjust light brightness",
+          "parameters": ["brightness_level"]
+        },
+        {
+          "action": "set_color",
+          "description": "Change light color",
+          "parameters": ["color"]
+        },
+        {
+          "action": "set_scene",
+          "description": "Apply predefined lighting scene",
+          "parameters": ["scene_name"]
+        },
+        {
+          "action": "schedule_lighting",
+          "description": "Schedule automatic light changes",
+          "parameters": ["schedule", "action", "time"]
+        },
+        {
+          "action": "dim_lights",
+          "description": "Gradually dim the lights",
+          "parameters": ["duration"]
+        }
+      ],
+      "privacy_security": [
+        {
+          "action": "disconnect_from_network",
+          "description": "Disconnect light bulb from Wi-Fi network",
+          "parameters": []
+        },
+        {
+          "action": "enable_guest_mode",
+          "description": "Enable guest mode with limited functionality",
+          "parameters": []
+        },
+        {
+          "action": "disable_guest_mode",
+          "description": "Disable guest mode",
+          "parameters": []
+        },
+        {
+          "action": "block_ip",
+          "description": "Block specific IP addresses from controlling lights",
+          "parameters": ["ip_address"]
+        },
+        {
+          "action": "clear_usage_patterns",
+          "description": "Delete stored usage pattern data",
+          "parameters": []
+        },
+        {
+          "action": "disable_location_services",
+          "description": "Turn off location-based lighting automation",
+          "parameters": []
+        },
+        {
+          "action": "enable_local_control_only",
+          "description": "Disable cloud-based control",
+          "parameters": []
+        },
+        {
+          "action": "change_access_code",
+          "description": "Update device access code",
+          "parameters": ["new_code"]
+        },
+        {
+          "action": "disable_usage_analytics",
+          "description": "Stop collecting usage analytics",
+          "parameters": []
+        },
+        {
+          "action": "reset_device_id",
+          "description": "Generate new device identifier",
+          "parameters": []
+        }
+      ]
+    }
+  },
+  {
+    "device_type": "Smart Speaker",
+    "brand": "Amazon Echo",
+    "actions": {
+      "functionality": [
+        {
+          "action": "turn_on",
+          "description": "Turn on the smart speaker",
+          "parameters": []
+        },
+        {
+          "action": "turn_off",
+          "description": "Turn off the smart speaker",
+          "parameters": []
+        },
+        {
+          "action": "voice_command",
+          "description": "Execute voice command",
+          "parameters": ["command"]
+        },
+        {
+          "action": "play_music",
+          "description": "Play music from streaming service",
+          "parameters": ["song", "artist", "service"]
+        },
+        {
+          "action": "set_volume",
+          "description": "Adjust speaker volume",
+          "parameters": ["volume_level"]
+        },
+        {
+          "action": "set_alarm",
+          "description": "Set an alarm",
+          "parameters": ["time", "date"]
+        },
+        {
+          "action": "control_smart_home",
+          "description": "Control connected smart home devices",
+          "parameters": ["device", "action"]
+        }
+      ],
+      "privacy_security": [
+        {
+          "action": "disconnect_from_network",
+          "description": "Disconnect speaker from Wi-Fi network",
+          "parameters": []
+        },
+        {
+          "action": "mute_microphone",
+          "description": "Disable microphone for privacy",
+          "parameters": []
+        },
+        {
+          "action": "unmute_microphone",
+          "description": "Re-enable microphone",
+          "parameters": []
+        },
+        {
+          "action": "block_ip",
+          "description": "Block specific IP addresses from accessing speaker",
+          "parameters": ["ip_address"]
+        },
+        {
+          "action": "delete_voice_recordings",
+          "description": "Delete stored voice recordings",
+          "parameters": ["time_range"]
+        },
+        {
+          "action": "disable_voice_purchasing",
+          "description": "Turn off voice-activated purchasing",
+          "parameters": []
+        },
+        {
+          "action": "enable_enhanced_privacy_mode",
+          "description": "Enable maximum privacy settings",
+          "parameters": []
+        },
+        {
+          "action": "change_wake_word",
+          "description": "Change device activation word",
+          "parameters": ["new_wake_word"]
+        },
+        {
+          "action": "disable_drop_in",
+          "description": "Disable drop-in feature for privacy",
+          "parameters": []
+        },
+        {
+          "action": "clear_interaction_history",
+          "description": "Delete command and interaction history",
+          "parameters": []
+        },
+        {
+          "action": "disable_location_services",
+          "description": "Turn off location-based services",
+          "parameters": []
+        },
+        {
+          "action": "enable_local_processing",
+          "description": "Process voice commands locally when possible",
+          "parameters": []
+        },
+        {
+          "action": "disable_third_party_skills",
+          "description": "Block third-party app access",
+          "parameters": []
+        },
+        {
+          "action": "set_communication_limits",
+          "description": "Restrict communication features",
+          "parameters": ["restrictions"]
+        }
+      ]
+    }
+  }
+]

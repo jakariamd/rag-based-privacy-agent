@@ -1,0 +1,26 @@
+{"prompt": "What are the privacy implications of the smart thermostat device?", "completion": "privacy-query"}
+{"prompt": "Does the security camera device share data with third parties?", "completion": "privacy-query"}
+{"prompt": "What privacy options does the fitness tracker device provide?", "completion": "privacy-query"}
+{"prompt": "Can I delete my data from the servers?", "completion": "privacy-query"}
+{"prompt": "What are the data sharing practices of this device?", "completion": "privacy-query"}
+{"prompt": "Show me the privacy policy for the smart speaker device.", "completion": "privacy-query"}
+{"prompt": "What does this smart light bulb do?", "completion": "device-functionality-query"}
+{"prompt": "What can I do with this smart lock device?", "completion": "device-functionality-query"}
+{"prompt": "Explain this smart home hub.", "completion": "device-functionality-query"}
+{"prompt": "Who makes this smart refrigerator?", "completion": "device-functionality-query"}
+{"prompt": "How to set up this smart plug?", "completion": "device-functionality-query"}
+{"prompt": "What is the model number of this device?", "completion": "device-functionality-query"}
+{"prompt": "What is the current status of the smart bulb?", "completion": "device-status-related-information"}
+{"prompt": "What are the recent activities of the security camera?", "completion": "device-status-related-information"}
+{"prompt": "What does the network communication look like for this device?", "completion": "device-status-related-information"}
+{"prompt": "Show the device activity for the smart thermostat.", "completion": "device-status-related-information"}
+{"prompt": "Show the network activity of the smart lock.", "completion": "device-status-related-information"}
+{"prompt": "Block the smart speaker device.", "completion": "device-action-command"}
+{"prompt": "Unblock the smart camera.", "completion": "device-action-command"}
+{"prompt": "Disconnect from the wifi network.", "completion": "device-action-command"}
+{"prompt": "Connect to the wifi network.", "completion": "device-action-command"}
+{"prompt": "Turn on the smart light.", "completion": "device-action-command"}
+{"prompt": "Set the device in guest mode.", "completion": "device-action-command"}
+{"prompt": "Set temperature to 50F.", "completion": "device-action-command"}
+{"prompt": "Set brightness to 50%.", "completion": "device-action-command"}
+{"prompt": "Change light color to yellow.", "completion": "device-action-command"}

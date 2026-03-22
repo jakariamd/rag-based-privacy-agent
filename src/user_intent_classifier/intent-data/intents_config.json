@@ -1,0 +1,39 @@
+{
+  "intents": {
+    "privacy-query": [
+      "What are the privacy implications of the {device_name} device?",
+      "Does {device_name} device share data with third parties?",
+      "What privacy options {device_name} device provides?",
+      "Can I delete my data from servers?",
+      "What are the data sharing practices of this device?",
+      "Show me the privacy policy for this device."
+    ],
+    "device-functionality-query": [
+      "What does this device do?",
+      "What can I do with this device?",
+      "Explain this device.",
+      "Who makes this device?",
+      "How to setup this device?",
+      "What is the model number?",
+      "What type of device is this?"
+    ],
+    "device-status-related-information": [
+      "What is the current status of this device?",
+      "What are the recent activities of this device?",
+      "What does the network communication look like?",
+      "Show the device activity.",
+      "Show the network activity."
+    ],
+    "device-action-command": [
+      "Block the <device-name> device.",
+      "Unblock the device.",
+      "Disconnect from wifi network.",
+      "Connect to wifi network.",
+      "Turn on/off the device.",
+      "Set the device in guest mode.",
+      "Set temperature to 50F.",
+      "Set brightness to 50%.",
+      "Change light color to yellow."
+    ]
+  }
+}

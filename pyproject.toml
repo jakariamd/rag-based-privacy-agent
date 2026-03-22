@@ -1,0 +1,24 @@
+[project]
+name = "rag-agent"
+version = "0.1.0"
+description = "This is a rag based privacy agent"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "libinspector",
+    "streamlit>=1.44.1",
+    "scipy==1.15.3",
+    "statsmodels==0.14.4",
+    "scikit-learn==1.7.0",
+    "ipykernel>=6.30.1",
+    "jupyter>=1.1.1",
+    "notebook>=7.4.5",
+    "duckduckgo-search>=8.1.1",
+    "pypdf2>=3.0.1",
+    "google-genai>=0.5.0",
+    "plotly",
+    "pytest>=8.3",
+]
+
+[tool.uv.sources]
+libinspector = { git = "https://github.com/nyu-mlab/inspector-core-library.git" }

@@ -1,0 +1,181 @@
+[
+    {
+        "device": "Amazon Echo Dot",
+        "brand": "Amazon",
+        "policy_urls": [
+            "https://www.amazon.com/gp/help/customer/display.html?nodeId=468496",
+            "https://www.amazon.com/Alexa-Privacy-Hub/b?ie=UTF8&node=19149155011",
+            "https://www.amazon.com/gp/help/customer/display.html?nodeId=GVP69FUJ48X9DK8V",
+            "https://www.amazon.com/gp/help/customer/display.html?nodeId=201809740"
+        ],
+        "product_urls": [
+            "https://www.amazon.com/echo",
+            "https://www.amazon.com/b?node=9818047011",
+            "https://www.amazon.com/dp/B0DCCNHWV5?ref=aucc_web_red_xaa_evgn_tx_0002",
+            "https://alexa.amazon.com/",
+            "https://a.co/d/dr1m2rb",
+            "https://www.amazon.com/Amazon-vibrant-helpful-routines-Charcoal/dp/B09B8V1LZ3/ref=sr_1_1?dib=eyJ2IjoiMSJ9.h8GVEqjw8li_E5SynpC-rZmemIhl_4OaG6dsMNVfqDipPV0ICoY_8e0KscCgUt5TOt9B7yzmyf4Zl176Qnk_9jUMO9oFaNjfmtXtecRiDjpr7iFffrUfiKZa3a6Ev2bVGrs1KibobUR65RcKtyvhnBh4zweQLwPfJfanjOK2h3BxQzoIvMouDw3LOoCUrMsVcP-pUqtaSiO80p9GeFRvKk5n-X7PnrvBhmKMdHdx278.XJFYtMBTJZI1sseVNFE_ov0-Crmz261sVGB97M7Ri3k&dib_tag=se&keywords=echo%2Bdot&qid=1755657209&sr=8-1&ufe=app_do%3Aamzn1.fos.74097168-0c10-4b8a-b96b-8388a1a12daf&th=1"
+        ],
+        "manual_urls": [
+            "https://www.amazon.com/gp/help/customer/display.html?nodeId=202016340",
+            "https://www.amazon.com/alexa-setup-guide/b?ie=UTF8&node=17978645011"
+        ]
+    },
+    {
+        "device": "Amazon Plug",
+        "brand": "Amazon",
+        "policy_urls": [
+            "https://www.amazon.com/gp/help/customer/display.html?nodeId=468496",
+            "https://www.amazon.com/Alexa-Privacy-Hub/b?ie=UTF8&node=19149155011",
+            "https://www.amazon.com/gp/help/customer/display.html?nodeId=GVP69FUJ48X9DK8V",
+            "https://www.amazon.com/gp/help/customer/display.html?nodeId=201809740",
+            "https://www.amazon.com/b?ie=UTF8&node=23608614011",
+            "https://www.amazon.com/gp/help/customer/display.html?nodeId=202071760"
+        ],
+        "product_urls": [
+            "https://www.amazon.com/Amazon-smart-plug-works-with-Alexa/dp/B089DR29T6?th=1",
+            "https://www.amazon.com/Amazon-Basics-Single-Outlet-Indoor/dp/B0CL9CG87N/ref=sr_1_2_ffob_sspa?c=ts&dib=eyJ2IjoiMSJ9.enFm2DsrgIanhiVdOdwDkAO4OaCAopo4amfDMHtZfopN2eNgjAlwGsDFmrzg7TCQMT7awaxEJ9DXaELYzg3B6cHDXUgrABPejR6FFxNZbxzRRHL4-dkr0mQhk4bkUF87NkF79dqTsgERMWz-uuyRfCh_B_lEVE95RJ0XuSr1DdJp_oJV-Foa_Gt46LCtSYOkLy_7hT6SjBc-zI1BZf_MQZv_3jfJ7LBQXpgav0R7u5NOCP9RgUm6fxbDYONXEIuxnNzcl0nr9yDPiWS-aqTKYaq8gvf50F1plmw93IBnt34.9vcgP3Q1r3h_raKfYrHNX-ErLTgOAoOvLl3Vb5TKnbw&dib_tag=se&keywords=Electric%2BPlugs&qid=1755658473&s=lamps-light&sr=1-2-spons&ts_id=6396120011&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1"
+        ],
+        "manual_urls": [
+            "https://www.amazon.com/gp/help/customer/display.html?nodeId=GHP4MCBHNRQ87XZF",
+            "https://www.amazon.com/gp/help/customer/display.html?nodeId=TpjzykKMq8dankfOL1"
+        ]
+    },
+    {
+        "device": "Amazon Echo Show",
+        "brand": "Amazon",
+        "policy_urls": [
+            "https://www.amazon.com/gp/help/customer/display.html?nodeId=468496",
+            "https://www.amazon.com/Alexa-Privacy-Hub/b?ie=UTF8&node=19149155011",
+            "https://www.amazon.com/gp/help/customer/display.html?nodeId=GVP69FUJ48X9DK8V",
+            "https://www.amazon.com/gp/help/customer/display.html?nodeId=201809740",
+            "https://www.amazon.com/b?ie=UTF8&node=23608614011",
+            "https://www.amazon.com/gp/help/customer/display.html?nodeId=202071760"
+        ],
+        "product_urls": [
+           "https://www.amazon.com/b?node=9818047011&tag=googhydr-20&hvadid=570444916768&hvpos=&hvnetw=g&hvrand=17415798959204402924&hvpone=&hvptwo=&hvqmt=e&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9197851&hvtargid=kwd-309179344440&ref=pd_sl_35heu0ihpi_e&gad_campaignid=893848953&gbraid=0AAAAADl_c3IxnGNauwqL-O4O7VDPdONiC&gclid=Cj0KCQjwwZDFBhCpARIsAB95qO3EiGWmDMUj2U1fSawEGixviXsKqmjqW53ziVrcHNMTSI-qeMTGN3EaAv7EEALw_wcB",
+           "https://www.bestbuy.com/site/amazon-echo-show-5-3rd-generation-5-5-inch-smart-display-with-alexa-charcoal/6544304.p?skuId=6544304&ref=212&loc=22887138172&gad_source=1&gad_campaignid=22887138172&gbraid=0AAAAAD-ORIgsPUHLEqqxxgJ6BTnZr6xnE&gclid=Cj0KCQjwwZDFBhCpARIsAB95qO3frUYbFf_rsiv5rnYR16f4Ur-xIhUS-YbMMSc_GQgvRNXK1iYQQlsaAkKIEALw_wcB&gclsrc=aw.ds",
+           "https://www.amazon.com/All-New-Echo-Show-8/dp/B0BLS3Y632/ref=sr_1_2?dib=eyJ2IjoiMSJ9._mb2-m-jSzBFSM-1_CoLCMaWD9vWujukFLf2VwXVfymCpgHEThT0YB8wUMnhpBFVK_nMjocM3XYkjLkjPZmFnEUBVL2v4XFapmoc1w3Fu3E0aE-gGHM4nzDLDlkqr1MNAWHmAWuSCv4rNfanZKHONBbHnZBZfrDGrfq8eydwPmTvD3OzaLu9NX3R5rgj3I8IxMCQbeP6cGvTfGQAqAkIiDgJNssXx1UptXcFx_BmZBo.97PxgBAlXP5o2GfSBUBLnLBsZlezNZpEHd58OJVMyJY&dib_tag=se&keywords=echo%2Bshow&qid=1755657563&sr=8-2&ufe=app_do%3Aamzn1.fos.74097168-0c10-4b8a-b96b-8388a1a12daf&th=1",
+           "https://www.amazon.com/smart-home-devices/b?ie=UTF8&node=9818047011",
+           "https://www.amazon.com/dp/B09B2SBHQK?ref=amzdv_ucc_dp_lod__B09B2SBHQK&th=1"
+        ],
+        "manual_urls": [
+            "https://www.amazon.com/gp/help/customer/display.html?nodeId=202016340",
+            "https://www.amazon.com/alexa-setup-guide/b?ie=UTF8&node=17978645011",
+            "https://d1ergij2b6wmg5.cloudfront.net/Amazon_Echo_Quick_Start_Guide.pdf"
+            
+        ]
+    },
+    {
+        "device": "Google Nest Thermostat",
+        "brand": "Google",
+        "policy_urls": [
+            "https://policies.google.com/privacy",
+            "https://support.google.com/googlenest/thermostats?hl=en&sjid=4565142753984745171-NA#topic=9361772"
+        ],
+        "product_urls": [
+            "https://store.google.com/product/nest_thermostat"
+        ],
+        "manual_urls": [
+            "https://support.google.com/googlenest/answer/9248184?hl=en",
+            "https://support.google.com/googlenest/answer/9373007?hl=en"
+        ]
+    },
+    {
+        "device": "Ring Video Doorbell",
+        "brand": "Ring",
+        "policy_urls": [
+            "https://ring.com/privacy"
+        ],
+        "product_urls": [
+            "https://ring.com/video-doorbell-cameras?srsltid=AfmBOorgItpTd1SnsQ6SAk6IjhzhU-IEXDnTV-_6KOUvquqT33CEdyyu"
+        ],
+        "manual_urls": [
+            "https://ring.com/gb/en/support/articles/q39h4/Ring-Device-Manuals?srsltid=AfmBOooIx5dsrxdpFDx_vwEQhEXZZ4XYME5MXk9NSvccuUr9MCnP60Hk",
+            "https://ring.com/gb/en/support/articles/t475t/Download-the-Manual-Ring-Video-Doorbell-2nd-Gen?srsltid=AfmBOoqWzmaHcsQ97MoPUTYZNwPpXk1cKTZZRSKrCJUZXXfwBVQl7lIZ"
+        ]
+    },
+    {
+        "device": "Philips Hue",
+        "brand": "Signify",
+        "policy_urls": [
+            "https://www.signify.com/global/privacy"
+        ],
+        "product_urls": [
+            "https://www.philips-hue.com/en-us/p/hue-white-and-color-ambiance-a19-e26-smart-bulb-60-w-3-pack/046677562786"
+        ],
+        "manual_urls": [
+            "https://www.philips-hue.com/en-us/support/manuals"
+        ]
+    },
+    {
+        "device": "iRobot Roomba",
+        "brand": "iRobot",
+        "policy_urls": [
+            "https://www.irobot.com/en_US/privacy-policy.html"
+        ],
+        "product_urls": [
+            "https://www.irobot.com/en_US/roomba-max-705-combo-robot-plus-autowash-dock/X185020.html"
+        ],
+        "manual_urls": [
+            "https://homesupport.irobot.com/s/article/843"
+        ]
+    },
+    {
+        "device": "Google Home Mini",
+        "brand": "Google",
+        "policy_urls": [
+            "https://policies.google.com/privacy",
+            "https://support.google.com/googlenest/answer/7072285?hl=en",
+            "https://nest.com/legal/privacy-statement-for-nest-products-and-services/",
+            "https://safety.google/nest/",
+            "https://policies.google.com/privacy?hl=en-US"
+        ],
+        "product_urls": [
+            "https://store.google.com/product/google_home_mini",
+            "https://store.google.com/product/google_nest_mini?hl=en-US",
+            "https://www.bestbuy.com/site/home-mini-1st-generation-smart-speaker-with-google-assistant-chalk/6082194.p?skuId=6082194"
+        ],
+        "manual_urls": [
+            "https://support.google.com/product-documentation/answer/7055908?hl=en-AU#zippy=%2Cgoogle-home-mini-st-gen",
+            "https://support.google.com/googlenest/answer/7029485?hl=en&co=GENIE.Platform%3DAndroid"
+        ]
+    },
+    {
+        "device": "TP-Link Bulb",
+        "brand": "TP-Link",
+        "policy_urls": [
+            "https://www.tp-link.com/us/about-us/privacy/",
+            "https://privacy.tp-link.com/web/official/privacy-policy",
+            "https://www.tp-link.com/us/about-us/kasa-privacy/",
+            "https://privacy.tp-link.com/web/official/privacy-policy?region=Global"
+        ],
+        "product_urls": [
+            "https://www.tp-link.com/us/home-networking/smart-bulb/tapo-l535e/",
+            "https://www.tp-link.com/us/home-networking/smart-bulb/lb100-tkit/",
+            "https://www.tp-link.com/us/home-networking/smart-bulb/kb130/",
+            "https://www.amazon.com/Kasa-Smart-Changing-Dimmable-Compatible/dp/B08TB8Z5HF/ref=ast_sto_dp_puis?th=1"
+
+        ],
+        "manual_urls": [
+            "https://www.tp-link.com/us/user-guides/kl1xx_v2/set-up-your-smart-bulb",
+            "https://www.tp-link.com/us/user-guides/kl1xx_v2/?modelName=KL125_V1.2",
+            "https://www.tp-link.com/us/user-guides/kl1xx_v2/introduction"
+        ]
+    },
+    {
+        "device": "Gosund Smart Plug",
+        "brand": "Gosund",
+        "policy_urls": [
+            "https://www.gosund.com/pages/privacy-policy",
+            "https://www.gosund.com/pages/terms-of-service"
+        ],
+        "product_urls": [
+            "http://www.gosund.net/#/detail?detId=13"
+        ],
+        "manual_urls": [
+            "https://community.home-assistant.io/t/gosund-plugs/759850",
+            "https://manuals.plus/gosund/gosund-smart-plug-manual"
+        ]
+    }
+]

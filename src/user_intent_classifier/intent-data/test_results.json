@@ -1,0 +1,268 @@
+{
+  "total_examples": 26,
+  "correct_predictions": 21,
+  "accuracy": 0.8076923076923077,
+  "average_response_time": 0.6831417817335862,
+  "results": [
+    {
+      "user_input": "What are the privacy implications of the smart thermostat device?",
+      "expected": "privacy-query",
+      "predicted": [
+        "privacy-query",
+        0.9
+      ],
+      "correct": true,
+      "time": 5.256186246871948
+    },
+    {
+      "user_input": "Does the security camera device share data with third parties?",
+      "expected": "privacy-query",
+      "predicted": [
+        "privacy-query",
+        0.9
+      ],
+      "correct": true,
+      "time": 0.4871790409088135
+    },
+    {
+      "user_input": "What privacy options does the fitness tracker device provide?",
+      "expected": "privacy-query",
+      "predicted": [
+        "privacy-query",
+        0.9
+      ],
+      "correct": true,
+      "time": 0.47910404205322266
+    },
+    {
+      "user_input": "Can I delete my data from the servers?",
+      "expected": "privacy-query",
+      "predicted": [
+        "privacy-query",
+        0.9
+      ],
+      "correct": true,
+      "time": 0.4861748218536377
+    },
+    {
+      "user_input": "What are the data sharing practices of this device?",
+      "expected": "privacy-query",
+      "predicted": [
+        "privacy-query",
+        0.9
+      ],
+      "correct": true,
+      "time": 0.47408604621887207
+    },
+    {
+      "user_input": "Show me the privacy policy for the smart speaker device.",
+      "expected": "privacy-query",
+      "predicted": [
+        "privacy-query",
+        0.9
+      ],
+      "correct": true,
+      "time": 0.47748780250549316
+    },
+    {
+      "user_input": "What does this smart light bulb do?",
+      "expected": "device-functionality-query",
+      "predicted": [
+        "device-functionality-query",
+        0.9
+      ],
+      "correct": true,
+      "time": 0.580482006072998
+    },
+    {
+      "user_input": "What can I do with this smart lock device?",
+      "expected": "device-functionality-query",
+      "predicted": [
+        "device-functionality-query",
+        0.9
+      ],
+      "correct": true,
+      "time": 0.5810379981994629
+    },
+    {
+      "user_input": "Explain this smart home hub.",
+      "expected": "device-functionality-query",
+      "predicted": [
+        "device-functionality-query",
+        0.9
+      ],
+      "correct": true,
+      "time": 0.4330112934112549
+    },
+    {
+      "user_input": "Who makes this smart refrigerator?",
+      "expected": "device-functionality-query",
+      "predicted": [
+        "device-functionality-query",
+        0.9
+      ],
+      "correct": true,
+      "time": 0.4301126003265381
+    },
+    {
+      "user_input": "How to set up this smart plug?",
+      "expected": "device-functionality-query",
+      "predicted": [
+        "device-functionality-query",
+        0.9
+      ],
+      "correct": true,
+      "time": 0.5795528888702393
+    },
+    {
+      "user_input": "What is the model number of this device?",
+      "expected": "device-functionality-query",
+      "predicted": [
+        "device-functionality-query",
+        0.9
+      ],
+      "correct": true,
+      "time": 0.5780889987945557
+    },
+    {
+      "user_input": "What is the current status of the smart bulb?",
+      "expected": "device-status-related-information",
+      "predicted": [
+        "device-status-related-information",
+        0.9
+      ],
+      "correct": true,
+      "time": 0.5810906887054443
+    },
+    {
+      "user_input": "What are the recent activities of the security camera?",
+      "expected": "device-status-related-information",
+      "predicted": [
+        "device-status-related-information",
+        0.9
+      ],
+      "correct": true,
+      "time": 0.5795540809631348
+    },
+    {
+      "user_input": "What does the network communication look like for this device?",
+      "expected": "device-status-related-information",
+      "predicted": [
+        "device-functionality-query",
+        0.9
+      ],
+      "correct": false,
+      "time": 0.5963420867919922
+    },
+    {
+      "user_input": "Show the device activity for the smart thermostat.",
+      "expected": "device-status-related-information",
+      "predicted": [
+        "device-status-related-information",
+        0.9
+      ],
+      "correct": true,
+      "time": 0.5810680389404297
+    },
+    {
+      "user_input": "Show the network activity of the smart lock.",
+      "expected": "device-status-related-information",
+      "predicted": [
+        "device-status-related-information",
+        0.9
+      ],
+      "correct": true,
+      "time": 0.5936300754547119
+    },
+    {
+      "user_input": "Block the smart speaker device.",
+      "expected": "device-action-command",
+      "predicted": [
+        "device-functionality-query",
+        0.9
+      ],
+      "correct": false,
+      "time": 0.4353160858154297
+    },
+    {
+      "user_input": "Unblock the smart camera.",
+      "expected": "device-action-command",
+      "predicted": [
+        "device-action-command",
+        0.9
+      ],
+      "correct": true,
+      "time": 0.38216066360473633
+    },
+    {
+      "user_input": "Disconnect from the wifi network.",
+      "expected": "device-action-command",
+      "predicted": [
+        "device-action-command",
+        0.9
+      ],
+      "correct": true,
+      "time": 0.4319899082183838
+    },
+    {
+      "user_input": "Connect to the wifi network.",
+      "expected": "device-action-command",
+      "predicted": [
+        "device-functionality-query",
+        0.9
+      ],
+      "correct": false,
+      "time": 0.4599151611328125
+    },
+    {
+      "user_input": "Turn on the smart light.",
+      "expected": "device-action-command",
+      "predicted": [
+        "device-action-command",
+        0.9
+      ],
+      "correct": true,
+      "time": 0.42498278617858887
+    },
+    {
+      "user_input": "Set the device in guest mode.",
+      "expected": "device-action-command",
+      "predicted": [
+        "device-functionality-query",
+        0.9
+      ],
+      "correct": false,
+      "time": 0.5975050926208496
+    },
+    {
+      "user_input": "Set temperature to 50F.",
+      "expected": "device-action-command",
+      "predicted": [
+        "device-action-command",
+        0.9
+      ],
+      "correct": true,
+      "time": 0.390805721282959
+    },
+    {
+      "user_input": "Set brightness to 50%.",
+      "expected": "device-action-command",
+      "predicted": [
+        "device-functionality-query",
+        0.9
+      ],
+      "correct": false,
+      "time": 0.448026180267334
+    },
+    {
+      "user_input": "Change light color to yellow.",
+      "expected": "device-action-command",
+      "predicted": [
+        "device-action-command",
+        0.9
+      ],
+      "correct": true,
+      "time": 0.4167959690093994
+    }
+  ]
+}
